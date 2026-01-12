@@ -3,7 +3,7 @@
 import React, { useEffect, useRef, useState } from 'react';
 import { motion, useInView, useMotionValue, useSpring } from 'framer-motion';
 
-const AnimatedNumber = ({ value, duration = 2 }) => {
+const AnimatedNumber = ({ value, duration = 2 }: { value: number; duration?: number }) => {
   const ref = useRef(null);
   const motionValue = useMotionValue(0);
   const springValue = useSpring(motionValue, {
@@ -71,7 +71,7 @@ const SocialProofBar = () => {
       y: 0,
       transition: {
         duration: 0.6,
-        ease: [0.22, 1, 0.36, 1],
+        ease: [0.25, 0.46, 0.45, 0.94],
       },
     },
   };
@@ -136,7 +136,7 @@ const SocialProofBar = () => {
             {metrics.map((metric, index) => (
               <motion.div
                 key={index}
-                variants={cardVariants}
+                
                 whileHover={{
                   scale: 1.03,
                   transition: { duration: 0.2 }
@@ -167,7 +167,6 @@ const SocialProofBar = () => {
                     {/* Number with Gradient */}
                     <div className="mb-3 font-bold tracking-tight" style={{ letterSpacing: '-0.02em' }}>
                       <span className="text-4xl sm:text-5xl bg-gradient-to-r from-blue-400 via-blue-500 to-indigo-600 bg-clip-text text-transparent drop-shadow-[0_0_25px_rgba(59,130,246,0.4)]">
-                        {metric.prefix}
                         <AnimatedNumber value={metric.number} />
                         {metric.suffix}
                       </span>

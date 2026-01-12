@@ -5,7 +5,7 @@ import { ChevronDown, Menu, X, TrendingUp } from 'lucide-react';
 
 const PremiumNavbar = () => {
   const [isScrolled, setIsScrolled] = useState(false);
-  const [activeDropdown, setActiveDropdown] = useState(null);
+  const [activeDropdown, setActiveDropdown] = useState<string | null>(null);
   const [isMobileMenuOpen, setIsMobileMenuOpen] = useState(false);
 
   useEffect(() => {
@@ -58,7 +58,7 @@ const PremiumNavbar = () => {
     }
   };
 
-  const DropdownMenu = ({ items, isOpen }) => (
+  const DropdownMenu = ({ items, isOpen }: { items: typeof navItems.seo.items; isOpen: boolean }) => (
     <AnimatePresence>
       {isOpen && (
         <motion.div
