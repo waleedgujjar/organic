@@ -1,7 +1,7 @@
 "use client";
 import React, { useState, useEffect } from 'react';
 import { motion, AnimatePresence } from 'framer-motion';
-import { ChevronDown, Menu, X, Zap } from 'lucide-react';
+import { ChevronDown, Menu, X, TrendingUp } from 'lucide-react';
 
 const PremiumNavbar = () => {
   const [isScrolled, setIsScrolled] = useState(false);
@@ -17,43 +17,43 @@ const PremiumNavbar = () => {
   }, []);
 
   const navItems = {
-    product: {
-      label: 'Product',
+    seo: {
+      label: 'SEO Services',
       items: [
-        { name: 'AI SEO Engine', desc: 'Intelligent optimization' },
-        { name: 'Backlink Authority', desc: 'High-DA link building' },
-        { name: 'Software Builder', desc: 'Custom platforms' },
-        { name: 'Growth Automation', desc: 'AI-powered workflows' },
-        { name: 'Analytics Dashboard', desc: 'Real-time insights' },
+        { name: 'On-Page SEO', desc: 'Content & technical optimization' },
+        { name: 'Off-Page SEO', desc: 'Authority building strategies' },
+        { name: 'Local SEO', desc: 'Dominate local search' },
+        { name: 'Technical SEO', desc: 'Site performance & indexing' },
+        { name: 'SEO Audit', desc: 'Complete site analysis' },
       ]
     },
-    solutions: {
-      label: 'Solutions',
+    backlinks: {
+      label: 'Backlink Services',
       items: [
-        { name: 'For Startups', desc: 'Scale from zero to one' },
-        { name: 'For Agencies', desc: 'White-label ready' },
-        { name: 'For SaaS Companies', desc: 'Growth at scale' },
-        { name: 'For Ecommerce', desc: 'Revenue optimization' },
-        { name: 'For Enterprises', desc: 'Custom solutions' },
+        { name: 'High-DA Backlinks', desc: 'Premium authority links' },
+        { name: 'Guest Posting', desc: 'Quality content placement' },
+        { name: 'Link Building', desc: 'Strategic link acquisition' },
+        { name: 'Niche Edits', desc: 'Contextual link insertion' },
+        { name: 'Link Outreach', desc: 'Manual relationship building' },
       ]
     },
-    platform: {
-      label: 'Platform',
+    content: {
+      label: 'Content Marketing',
       items: [
-        { name: 'Dashboard', desc: 'Unified control center' },
-        { name: 'AI Workflows', desc: 'Automation engine' },
-        { name: 'Integrations', desc: 'Connect your stack' },
-        { name: 'API', desc: 'Developer first' },
-        { name: 'Security', desc: 'Enterprise-grade' },
+        { name: 'Content Strategy', desc: 'Data-driven planning' },
+        { name: 'SEO Content Writing', desc: 'Optimized blog posts' },
+        { name: 'Copywriting', desc: 'Conversion-focused copy' },
+        { name: 'Content Optimization', desc: 'Improve existing content' },
+        { name: 'Content Calendar', desc: 'Strategic scheduling' },
       ]
     },
     resources: {
       label: 'Resources',
       items: [
-        { name: 'Docs', desc: 'Complete guides' },
-        { name: 'Blog', desc: 'Growth insights' },
-        { name: 'Case Studies', desc: 'Success stories' },
-        { name: 'Help Center', desc: '24/7 support' },
+        { name: 'SEO Blog', desc: 'Latest strategies & tips' },
+        { name: 'Case Studies', desc: 'Real client results' },
+        { name: 'SEO Tools', desc: 'Free SEO utilities' },
+        { name: 'Knowledge Base', desc: 'Complete SEO guides' },
       ]
     }
   };
@@ -68,7 +68,7 @@ const PremiumNavbar = () => {
           transition={{ duration: 0.2, ease: [0.22, 1, 0.36, 1] }}
           className="absolute top-full left-1/2 -translate-x-1/2 mt-2 w-72 z-50"
         >
-          <div className="bg-slate-900/95 backdrop-blur-xl rounded-2xl border border-white/10 shadow-2xl overflow-hidden">
+          <div className="bg-[#0a0f2c]/95 backdrop-blur-xl rounded-2xl border border-white/10 shadow-2xl overflow-hidden">
             <div className="p-2">
               {items.map((item, i) => (
                 <motion.a
@@ -111,7 +111,7 @@ const PremiumNavbar = () => {
             animate={{ x: 0 }}
             exit={{ x: '100%' }}
             transition={{ type: 'spring', damping: 30, stiffness: 300 }}
-            className="fixed top-0 right-0 bottom-0 w-full max-w-md bg-slate-950/98 backdrop-blur-xl border-l border-white/10 z-50 overflow-y-auto lg:hidden"
+            className="fixed top-0 right-0 bottom-0 w-full max-w-md bg-[#050510]/98 backdrop-blur-xl border-l border-white/10 z-50 overflow-y-auto lg:hidden"
           >
             <div className="p-6">
               {/* Close Button */}
@@ -124,10 +124,10 @@ const PremiumNavbar = () => {
 
               {/* Logo */}
               <div className="flex items-center gap-3 mb-8">
-                <div className="w-10 h-10 rounded-xl bg-gradient-to-br from-blue-500 to-indigo-600 flex items-center justify-center">
-                  <Zap className="w-6 h-6 text-white" />
+                <div className="w-10 h-10 rounded-xl bg-gradient-to-br from-blue-500 to-indigo-600 flex items-center justify-center shadow-lg shadow-blue-500/30">
+                  <TrendingUp className="w-6 h-6 text-white" />
                 </div>
-                <span className="text-xl font-bold text-white">GrowthAI</span>
+                <span className="text-xl font-bold text-white">SATHUBS</span>
               </div>
 
               {/* Mobile Nav Items */}
@@ -183,7 +183,7 @@ const PremiumNavbar = () => {
                   href="#"
                   className="block w-full py-3 px-6 text-center text-white font-semibold rounded-full bg-gradient-to-r from-blue-600 to-indigo-600 hover:from-blue-500 hover:to-purple-600 transition-all duration-300 shadow-[0_0_20px_rgba(59,130,246,0.3)]"
                 >
-                  Start Free
+                  Get Started
                 </a>
               </div>
             </div>
@@ -200,7 +200,7 @@ const PremiumNavbar = () => {
         animate={{ y: 0 }}
         className={`fixed top-0 left-0 right-0 z-40 transition-all duration-300 ${
           isScrolled 
-            ? 'bg-slate-950/80 backdrop-blur-xl border-b border-white/10 shadow-[0_0_30px_rgba(59,130,246,0.1)]' 
+            ? 'bg-[#050510]/80 backdrop-blur-xl border-b border-white/10 shadow-[0_0_30px_rgba(59,130,246,0.1)]' 
             : 'bg-transparent'
         }`}
       >
@@ -211,12 +211,12 @@ const PremiumNavbar = () => {
             <a href="#" className="flex items-center gap-3 group">
               <motion.div 
                 whileHover={{ scale: 1.05 }}
-                className="w-9 h-9 rounded-xl bg-gradient-to-br from-blue-500 to-indigo-600 flex items-center justify-center shadow-lg group-hover:shadow-blue-500/50 transition-all duration-300"
+                className="w-9 h-9 rounded-xl bg-gradient-to-br from-blue-500 to-indigo-600 flex items-center justify-center shadow-lg shadow-blue-500/30 group-hover:shadow-blue-500/50 transition-all duration-300"
               >
-                <Zap className="w-5 h-5 text-white" />
+                <TrendingUp className="w-5 h-5 text-white" />
               </motion.div>
               <span className="text-lg font-bold text-white group-hover:text-blue-400 transition-colors">
-                GrowthAI
+                SATHUBS
               </span>
             </a>
 
@@ -257,7 +257,7 @@ const PremiumNavbar = () => {
               >
                 <div className="absolute inset-0 bg-gradient-to-r from-blue-600 to-indigo-600 group-hover:from-blue-500 group-hover:to-purple-600 transition-all duration-300" />
                 <div className="absolute inset-0 opacity-0 group-hover:opacity-100 transition-opacity duration-300 blur-xl bg-gradient-to-r from-blue-400 to-indigo-500" />
-                <span className="relative z-10">Start Free</span>
+                <span className="relative z-10">Get Started</span>
               </motion.a>
             </div>
 

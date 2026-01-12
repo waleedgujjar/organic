@@ -7,6 +7,7 @@ import Services from '@/components/Services';
 import TestimonialsSection from '@/components/Clients';
 import ContactSection from '@/components/Contact';
 import Footer from '@/components/Footer';
+import About from '@/components/About';
 
 const App = () => {
   return (
