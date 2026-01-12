@@ -127,7 +127,7 @@ const PremiumNavbar = () => {
                 <div className="w-10 h-10 rounded-xl bg-gradient-to-br from-blue-500 to-indigo-600 flex items-center justify-center shadow-lg shadow-blue-500/30">
                   <TrendingUp className="w-6 h-6 text-white" />
                 </div>
-                <span className="text-xl font-bold text-white">SATHUBS</span>
+                <span className="text-xl font-bold text-white">Organic Growth Labs</span>
               </div>
 
               {/* Mobile Nav Items */}
@@ -216,7 +216,7 @@ const PremiumNavbar = () => {
                 <TrendingUp className="w-5 h-5 text-white" />
               </motion.div>
               <span className="text-lg font-bold text-white group-hover:text-blue-400 transition-colors">
-                SATHUBS
+                Organic Growth Labs
               </span>
             </a>
 
